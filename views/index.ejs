@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="w-full min-h-screen bg-zinc-900">
+        <div class="form flex p-10 w-full text-white">
+            <form action="#" class="flex flex-col gap-5">
+                <input class="bg-zinc-700 outline-none" type="text" placeholder="title here....">
+                <textarea class="resize-none bg-zinc-700 outline-none" placeholder="your task here...."></textarea>
+                <input class="bg-zinc-700 px-4 py-2" type="submit" value="create task">
+            </form>
+        </div>
+        <div class="tasks p-10 flex  gap-10 items-center">
+            <% if(files.length > 0){%>
+                <% files.forEach((val) => {%>
+
+                })> 
+            } %>
+        </div>
+    </div>
+</body>
+
+</html>
